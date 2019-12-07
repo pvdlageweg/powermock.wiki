@@ -13,7 +13,7 @@ To bootstrap the Agent in JUnit you can use the `PowerMockRule` in the `powermoc
 @PrepareForTest(X.class);
 public class MyTest {
      @Rule
-     PowerMockRule rule = new PowerMockRule();
+     public PowerMockRule rule = new PowerMockRule();
 
      // Tests goes here
      ...

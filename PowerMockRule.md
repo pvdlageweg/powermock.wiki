@@ -10,7 +10,7 @@ Since version 1.4 it's possible to bootstrap PowerMock using a [JUnit Rule](http
 @PrepareForTest(X.class);
 public class MyTest {
     @Rule
-    PowerMockRule rule = new PowerMockRule();
+    public PowerMockRule rule = new PowerMockRule();
 
     // Tests goes here
     ...
